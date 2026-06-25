@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="header-title">GameStore</h1>
+        <div id="user-info"></div>
+        <button onclick="logout()">Выйти</button>
+    </header>
+
+    <div class="auth" id="auth-screen">
+        <h2>Вход в систему</h2>
+        <input type="text" id="username" placeholder="Логин" value="admin">
+        <input type="password" id="password" placeholder="Пароль" value="admin123">
+        <button onclick="login()">Войти</button>
+        <button onclick="guestMode()">Гость</button>
+    </div>
+
+    <div class="main" id="main-screen" style="display: none;">
+        <div class="filters">
+            <input type="text" id="search" placeholder="Поиск по названию..." onkeyup="filterGames()">
+            <select id="genre-filter" onchange="filterGames()"></select>
+            <label><input type="checkbox" id="in-stock" onchange="filterGames()"> Только в наличии</label>
+            <select id="sort" onchange="filterGames()">
+                <option value="new">Сначала новые</option>
+                <option value="old">Сначала старые</option>
+            </select>
+        </div>
+
+        <div class="games-grid" id="games-grid"></div>
+
+        <div id="admin-panel" style="display: none;">
+            <h2>Админ панель</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

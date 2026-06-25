@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f4f4f4; }
+header { background: #333; color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; }
+.games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.game-card { background: white; border-radius: 8px; padding: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.game-card.new { border: 3px solid #4CAF50; }
+.game-card.old { background: #ffebee; }
+img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; }
+.filters { margin: 20px 0; display: flex; gap: 10px; flex-wrap: wrap; }
